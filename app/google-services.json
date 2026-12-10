@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "734109142262",
+    "project_id": "dogadoptions-21c08",
+    "storage_bucket": "dogadoptions-21c08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734109142262:android:860a537138d1e99b7eb0d7",
+        "android_client_info": {
+          "package_name": "com.example.dogadoptions"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9ak82yYy2WmGubveBEoORtHVPso-SxfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
